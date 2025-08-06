@@ -1,0 +1,6 @@
+name = "goddard-react"  # You can change this to any unique name
+type = "javascript"
+compatibility_date = "2025-08-06"  # Use today's date (YYYY-MM-DD)
+account_id = "9b572b04fb917152597f49e387fc7d30"
+[site]
+bucket = "./dist"  # This is the folder Vite outputs after build
